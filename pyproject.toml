@@ -1,0 +1,9 @@
+[project]
+name = "guantai"
+version = "0.1.0"
+description = "关台 · 查验放行（过台必检，放行有凭）"
+requires-python = ">=3.9"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
