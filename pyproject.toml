@@ -1,9 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "guantai"
 version = "0.1.0"
-description = "关台 · 查验放行（过台必检，放行有凭）"
+description = "Permit gate MCP: rule-checked permits with hash verification and revocation. Pure stdlib."
+readme = "README.md"
 requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "元极恒一 (tanbopiao)" }]
+keywords = ["mcp", "yuanshu", "daotong", "stdlib"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries",
+]
 
-[build-system]
-requires = ["setuptools"]
-build-backend = "setuptools.build_meta"
+[project.urls]
+Homepage = "https://github.com/tanbopiao/guantai"
+Repository = "https://github.com/tanbopiao/guantai"
+
+[project.scripts]
+guantai-mcp = "guantai.mcp:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["guantai"]

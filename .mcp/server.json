@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tanbopiao/guantai",
+  "title": "关台 查验放行",
+  "description": "Permit gate MCP: rule-checked permits with hash verification and revocation. Pure stdlib.",
+  "version": "0.1.0",
+  "websiteUrl": "https://github.com/tanbopiao/guantai",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "guantai",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/tanbopiao/guantai",
+    "source": "github"
+  }
+}
